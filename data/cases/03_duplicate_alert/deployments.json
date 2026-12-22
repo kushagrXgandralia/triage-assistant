@@ -1,0 +1,9 @@
+[
+  {
+    "id": "DEP-103",
+    "service": "dispatch",
+    "version": "4.0.2",
+    "deployed_at": "2026-12-22T09:15:00Z",
+    "summary": "Show the restaurant phone number to drivers"
+  }
+]

@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-22T14:12:14Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "3bd03346", "seconds": 2}
+{"timestamp": "2026-12-22T14:15:53Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "a3ea284d", "seconds": 2}
+{"timestamp": "2026-12-22T14:24:22Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "4b4d8474", "delaySeconds": 3}
+{"timestamp": "2026-12-22T14:26:01Z", "level": "info", "service": "notifications", "message": "app alert sent", "requestId": "7ff12229"}
+{"timestamp": "2026-12-22T14:28:22Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "012d0ea6", "role": "customer"}
+{"timestamp": "2026-12-22T14:33:34Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "a9964aef", "seconds": 2}
+{"timestamp": "2026-12-22T14:38:56Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "15c1d2df", "delaySeconds": 3}
+{"timestamp": "2026-12-22T14:52:30Z", "level": "info", "service": "auth", "message": "token refreshed", "requestId": "75139237"}
+{"timestamp": "2026-12-22T14:56:24Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "a7a11490", "seconds": 2}
+{"timestamp": "2026-12-22T14:58:12Z", "level": "info", "service": "orders", "message": "delivery page served", "requestId": "4735af1c", "status": 200, "viewerId": "c-3102", "deliveryId": 88120, "deliveryOwnerId": "c-3102"}
+{"timestamp": "2026-12-22T14:58:15Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "6822a6b2", "seconds": 4}
+{"timestamp": "2026-12-22T14:58:40Z", "level": "info", "service": "orders", "message": "delivery page served", "requestId": "ff666589", "status": 200, "viewerId": "c-3102", "deliveryId": 88121, "deliveryOwnerId": "c-8775"}
+{"timestamp": "2026-12-22T14:59:20Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "8d1fe1da", "delaySeconds": 3}
+{"timestamp": "2026-12-22T15:02:35Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "fee5a5b2", "seconds": 2}
+{"timestamp": "2026-12-22T15:04:57Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "ee82ec3f", "seconds": 2}

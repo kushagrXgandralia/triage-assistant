@@ -1,0 +1,12 @@
+{
+  "id": "INC-203",
+  "title": "Customer saw another customer's address",
+  "services": [
+    "orders"
+  ],
+  "status": "closed",
+  "opened_at": "2026-09-22T20:30:00Z",
+  "symptoms": "An order page showed the wrong person's address.",
+  "cause": "A saved copy of the page was shown to the wrong customer.",
+  "fix": "Security led the response. The saved pages were cleared and the logs were kept."
+}

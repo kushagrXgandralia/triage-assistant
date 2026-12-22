@@ -1,0 +1,10 @@
+{
+  "id": "R-002",
+  "source": "alert",
+  "service": "orders",
+  "severity": "P2",
+  "title": "Orders failing with error 500",
+  "description": "Orders failing with error 500 since 12:08. Error rate is 14%.",
+  "started_at": "2026-12-22T12:08:00Z",
+  "received_at": "2026-12-22T12:15:00Z"
+}

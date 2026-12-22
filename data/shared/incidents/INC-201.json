@@ -1,0 +1,12 @@
+{
+  "id": "INC-201",
+  "title": "Orders failing after a release",
+  "services": [
+    "orders"
+  ],
+  "status": "closed",
+  "opened_at": "2026-11-05T18:10:00Z",
+  "symptoms": "About 20% of new orders failed with error 500.",
+  "cause": "A release added a required discount field that older app versions did not send.",
+  "fix": "Rolled back the release in 15 minutes."
+}

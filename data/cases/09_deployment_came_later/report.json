@@ -1,0 +1,9 @@
+{
+  "id": "R-009",
+  "source": "support",
+  "service": "notifications",
+  "title": "Texts are late",
+  "description": "Texts have been late since 11:00. Customers get them about 15 minutes after ordering.",
+  "started_at": "2026-12-22T11:00:00Z",
+  "received_at": "2026-12-22T11:50:00Z"
+}

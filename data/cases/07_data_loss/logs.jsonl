@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-22T18:48:18Z", "level": "info", "service": "payments", "message": "payment declined", "requestId": "ae97ba94", "reason": "card declined"}
+{"timestamp": "2026-12-22T19:04:37Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "2e44158b", "seconds": 2}
+{"timestamp": "2026-12-22T19:04:50Z", "level": "info", "service": "orders", "message": "cleanup job started", "requestId": "1a61dbe2", "job": "old-order-cleanup"}
+{"timestamp": "2026-12-22T19:05:02Z", "level": "info", "service": "orders", "message": "order created", "requestId": "94e3bf91", "status": 201}
+{"timestamp": "2026-12-22T19:05:20Z", "level": "info", "service": "orders", "message": "cleanup job finished", "requestId": "923a7369", "job": "old-order-cleanup", "rowsRemoved": 200}
+{"timestamp": "2026-12-22T19:06:00Z", "level": "info", "service": "orders", "message": "order created", "requestId": "a38fd547", "status": 201}
+{"timestamp": "2026-12-22T19:12:08Z", "level": "warn", "service": "orders", "message": "order not found", "requestId": "301850c5", "status": 404}
+{"timestamp": "2026-12-22T19:15:24Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "5f557203", "state": "preparing"}
+{"timestamp": "2026-12-22T19:15:28Z", "level": "info", "service": "auth", "message": "login failed", "requestId": "18f135d2", "reason": "wrong password"}
+{"timestamp": "2026-12-22T19:28:46Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "8c38fb29", "seconds": 2}
+{"timestamp": "2026-12-22T19:37:49Z", "level": "info", "service": "auth", "message": "token refreshed", "requestId": "b64ce422"}
+{"timestamp": "2026-12-22T19:39:58Z", "level": "info", "service": "notifications", "message": "app alert sent", "requestId": "1012f037"}
+{"timestamp": "2026-12-22T19:40:03Z", "level": "info", "service": "payments", "message": "payment declined", "requestId": "907a70c3", "reason": "card declined"}
+{"timestamp": "2026-12-22T19:40:37Z", "level": "info", "service": "notifications", "message": "app alert sent", "requestId": "0f4205b4"}
+{"timestamp": "2026-12-22T19:41:27Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "9e7769b1", "seconds": 2}

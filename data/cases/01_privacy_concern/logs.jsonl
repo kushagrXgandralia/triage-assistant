@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-22T17:21:57Z", "level": "info", "service": "dispatch", "message": "driver assigned", "requestId": "ed2f89d9"}
+{"timestamp": "2026-12-22T17:26:52Z", "level": "info", "service": "auth", "message": "token refreshed", "requestId": "05805975"}
+{"timestamp": "2026-12-22T17:29:27Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "6a8ac4ba", "state": "delivered"}
+{"timestamp": "2026-12-22T17:34:32Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "d66b829e", "delaySeconds": 3}
+{"timestamp": "2026-12-22T17:37:32Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "ea90a8f0", "delaySeconds": 3}
+{"timestamp": "2026-12-22T17:41:16Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "8e73ca47", "delaySeconds": 3}
+{"timestamp": "2026-12-22T17:52:59Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "ec148cb4", "seconds": 2}
+{"timestamp": "2026-12-22T17:57:20Z", "level": "info", "service": "orders", "message": "order created", "requestId": "a46d6753", "status": 201}
+{"timestamp": "2026-12-22T17:59:14Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "19999e3f", "state": "delivered"}
+{"timestamp": "2026-12-22T18:00:50Z", "level": "info", "service": "auth", "message": "login failed", "requestId": "2f978d87", "reason": "wrong password"}
+{"timestamp": "2026-12-22T18:03:15Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "a11d459a", "state": "preparing"}
+{"timestamp": "2026-12-22T18:04:41Z", "level": "info", "service": "orders", "message": "order page served", "requestId": "fe175330", "status": 200, "savedCopy": true, "viewerId": "c-4471", "orderOwnerId": "c-9023"}
+{"timestamp": "2026-12-22T18:11:09Z", "level": "info", "service": "orders", "message": "order page served", "requestId": "b94067ed", "status": 200, "savedCopy": true, "viewerId": "c-4471", "orderOwnerId": "c-9023"}
+{"timestamp": "2026-12-22T18:12:36Z", "level": "info", "service": "dispatch", "message": "driver assigned", "requestId": "dc2574bd"}
+{"timestamp": "2026-12-22T18:17:16Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "4be03db0", "role": "customer"}

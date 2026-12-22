@@ -1,0 +1,12 @@
+{
+  "id": "INC-204",
+  "title": "Cleanup job deleted live orders",
+  "services": [
+    "orders"
+  ],
+  "status": "closed",
+  "opened_at": "2026-08-30T19:20:00Z",
+  "symptoms": "Recent orders disappeared from the app.",
+  "cause": "The cleanup job used the wrong date limit.",
+  "fix": "Stopped the job and restored the orders from a backup. An attempt to re-import by hand had overwritten some good records."
+}

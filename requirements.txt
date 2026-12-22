@@ -1,0 +1,4 @@
+anthropic>=2.25,<3
+boto3>=1.40,<2
+pydantic>=2.14,<3
+python-dotenv>=1,<2

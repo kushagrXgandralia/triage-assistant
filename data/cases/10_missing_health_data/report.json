@@ -1,0 +1,9 @@
+{
+  "id": "R-010",
+  "source": "support",
+  "service": "dispatch",
+  "title": "Drivers can't see their orders",
+  "description": "Some drivers say their order list has been empty since about 17:30.",
+  "started_at": "2026-12-22T17:30:00Z",
+  "received_at": "2026-12-22T17:45:00Z"
+}

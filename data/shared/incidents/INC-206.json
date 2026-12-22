@@ -1,0 +1,11 @@
+{
+  "id": "INC-206",
+  "title": "Driver location updates are slow",
+  "services": [
+    "dispatch"
+  ],
+  "status": "open",
+  "opened_at": "2026-12-21T12:20:00Z",
+  "symptoms": "Driver locations are 30 to 60 seconds behind during the lunch peak. Orders and driver assignment are not affected.",
+  "cause": "Too many location updates at peak time. The team is adding capacity this week."
+}

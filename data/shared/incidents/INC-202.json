@@ -1,0 +1,15 @@
+{
+  "id": "INC-202",
+  "title": "Nobody could log in or order",
+  "services": [
+    "auth",
+    "orders",
+    "payments",
+    "dispatch"
+  ],
+  "status": "closed",
+  "opened_at": "2026-10-14T06:00:00Z",
+  "symptoms": "Four services failed within two minutes.",
+  "cause": "The `auth` certificate had expired.",
+  "fix": "Renewed the certificate. Restarting the other services had not helped."
+}

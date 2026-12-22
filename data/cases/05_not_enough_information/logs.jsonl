@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-22T15:01:38Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "0585a01c", "seconds": 2}
+{"timestamp": "2026-12-22T15:14:42Z", "level": "info", "service": "dispatch", "message": "driver assigned", "requestId": "5c76f18a"}
+{"timestamp": "2026-12-22T15:16:49Z", "level": "info", "service": "auth", "message": "token refreshed", "requestId": "6a375391"}
+{"timestamp": "2026-12-22T15:37:36Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "2a7c1880", "state": "preparing"}
+{"timestamp": "2026-12-22T15:38:37Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "ef901b93", "state": "delivered"}
+{"timestamp": "2026-12-22T15:39:56Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "254cb864", "state": "delivered"}
+{"timestamp": "2026-12-22T15:42:11Z", "level": "info", "service": "payments", "message": "refund completed", "requestId": "43892dfc", "status": 200}
+{"timestamp": "2026-12-22T15:46:36Z", "level": "info", "service": "orders", "message": "order page served", "requestId": "10acff00", "status": 200}
+{"timestamp": "2026-12-22T15:47:41Z", "level": "info", "service": "orders", "message": "order page served", "requestId": "54f46a69", "status": 200}
+{"timestamp": "2026-12-22T15:48:07Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "4d25deb3", "state": "delivered"}
+{"timestamp": "2026-12-22T15:50:22Z", "level": "info", "service": "notifications", "message": "app alert sent", "requestId": "d1412584"}
+{"timestamp": "2026-12-22T15:51:17Z", "level": "info", "service": "auth", "message": "token refreshed", "requestId": "9a656aaf"}
+{"timestamp": "2026-12-22T15:52:03Z", "level": "info", "service": "dispatch", "message": "delivery completed", "requestId": "960d5a8f"}
+{"timestamp": "2026-12-22T15:58:07Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "00ddb74d", "seconds": 2}
+{"timestamp": "2026-12-22T15:58:39Z", "level": "info", "service": "orders", "message": "order created", "requestId": "98921396", "status": 201}

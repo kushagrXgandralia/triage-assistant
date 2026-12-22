@@ -1,0 +1,9 @@
+{
+  "id": "R-001",
+  "source": "support",
+  "service": "orders",
+  "title": "I can see another customer's address on my order page",
+  "description": "A customer opened their order page and saw a stranger's name and address. They sent a screenshot.",
+  "started_at": "2026-12-22T18:05:00Z",
+  "received_at": "2026-12-22T18:20:00Z"
+}

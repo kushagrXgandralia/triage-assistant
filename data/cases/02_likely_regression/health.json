@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-22T12:14:00Z",
+  "services": {
+    "auth": {
+      "status": "healthy",
+      "error_rate_percent": 0.6
+    },
+    "orders": {
+      "status": "degraded",
+      "error_rate_percent": 14.0
+    },
+    "payments": {
+      "status": "healthy",
+      "error_rate_percent": 0.1
+    },
+    "dispatch": {
+      "status": "healthy",
+      "error_rate_percent": 0.1
+    },
+    "notifications": {
+      "status": "healthy",
+      "error_rate_percent": 0.5
+    }
+  }
+}

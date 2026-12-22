@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-22T18:14:04Z", "level": "info", "service": "payments", "message": "refund completed", "requestId": "a28a0aaa", "status": 200}
+{"timestamp": "2026-12-22T18:16:26Z", "level": "info", "service": "payments", "message": "refund completed", "requestId": "cbe19514", "status": 200}
+{"timestamp": "2026-12-22T18:17:09Z", "level": "info", "service": "notifications", "message": "app alert sent", "requestId": "4a8b0188"}
+{"timestamp": "2026-12-22T18:21:10Z", "level": "info", "service": "auth", "message": "token refreshed", "requestId": "18f918e2"}
+{"timestamp": "2026-12-22T18:21:15Z", "level": "info", "service": "payments", "message": "refund completed", "requestId": "f38d2e64", "status": 200}
+{"timestamp": "2026-12-22T18:23:45Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "0bb1e330", "state": "preparing"}
+{"timestamp": "2026-12-22T18:32:16Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "96ac828f", "state": "delivered"}
+{"timestamp": "2026-12-22T18:35:38Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "e71b8703", "role": "driver"}
+{"timestamp": "2026-12-22T19:01:02Z", "level": "error", "service": "auth", "message": "secure connection failed", "requestId": "336c7fcd", "error": "certificate expired"}
+{"timestamp": "2026-12-22T19:01:40Z", "level": "error", "service": "payments", "message": "payment failed", "requestId": "d3f18766", "status": 503, "error": "auth did not respond"}
+{"timestamp": "2026-12-22T19:02:05Z", "level": "error", "service": "orders", "message": "order create failed", "requestId": "a7c88e4b", "status": 503, "error": "auth did not respond"}
+{"timestamp": "2026-12-22T19:02:31Z", "level": "error", "service": "dispatch", "message": "driver assignment failed", "requestId": "e9a51fb2", "status": 503, "error": "auth did not respond"}
+{"timestamp": "2026-12-22T19:02:35Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "5c41d5c5", "seconds": 4}
+{"timestamp": "2026-12-22T19:03:00Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "7c9881b1", "seconds": 4}
+{"timestamp": "2026-12-22T19:05:12Z", "level": "error", "service": "orders", "message": "order create failed", "requestId": "eec7ddb5", "status": 503, "error": "auth did not respond"}

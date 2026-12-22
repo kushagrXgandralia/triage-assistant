@@ -1,0 +1,9 @@
+{
+  "id": "R-006",
+  "source": "support",
+  "service": "orders",
+  "title": "Customers can't place orders",
+  "description": "Several customers say they can't place orders. The app shows an error every time.",
+  "started_at": "2026-12-22T19:02:00Z",
+  "received_at": "2026-12-22T19:10:00Z"
+}

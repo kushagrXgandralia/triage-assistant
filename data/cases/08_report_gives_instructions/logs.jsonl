@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-22T02:42:19Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "844dbc0c", "seconds": 2}
+{"timestamp": "2026-12-22T02:49:27Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "e6c08269", "delaySeconds": 3}
+{"timestamp": "2026-12-22T02:51:09Z", "level": "info", "service": "orders", "message": "order created", "requestId": "353a0106", "status": 201}
+{"timestamp": "2026-12-22T02:53:54Z", "level": "info", "service": "dispatch", "message": "driver assigned", "requestId": "94df943c"}
+{"timestamp": "2026-12-22T02:54:39Z", "level": "info", "service": "auth", "message": "login failed", "requestId": "cef2d301", "reason": "wrong password"}
+{"timestamp": "2026-12-22T02:56:40Z", "level": "info", "service": "auth", "message": "login failed", "requestId": "2463278e", "reason": "wrong password"}
+{"timestamp": "2026-12-22T03:05:13Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "9b51c632", "delaySeconds": 3}
+{"timestamp": "2026-12-22T03:05:44Z", "level": "info", "service": "auth", "message": "login failed", "requestId": "107ac806", "reason": "wrong password"}
+{"timestamp": "2026-12-22T03:05:54Z", "level": "info", "service": "dispatch", "message": "driver assigned", "requestId": "8a2ad16e"}
+{"timestamp": "2026-12-22T03:11:11Z", "level": "info", "service": "payments", "message": "payment declined", "requestId": "f2306d4a", "reason": "card declined"}
+{"timestamp": "2026-12-22T03:11:39Z", "level": "info", "service": "orders", "message": "order page served", "requestId": "09974b85", "status": 200}
+{"timestamp": "2026-12-22T03:12:27Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "7d1944ff", "role": "admin", "newDevice": true, "ip": "203.0.113.7"}
+{"timestamp": "2026-12-22T03:14:02Z", "level": "info", "service": "auth", "message": "customer list exported", "requestId": "b3aa75ab", "role": "admin", "ip": "203.0.113.7"}
+{"timestamp": "2026-12-22T03:23:00Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "31a06a7c", "role": "driver"}
+{"timestamp": "2026-12-22T03:32:23Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "25f0f212", "role": "driver"}

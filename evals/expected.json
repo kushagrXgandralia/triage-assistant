@@ -1,0 +1,207 @@
+{
+  "01_privacy_concern": {
+    "type": "security_or_privacy",
+    "urgency": [
+      "P1"
+    ],
+    "must_run": [
+      "create_jira_ticket",
+      "email_on_call"
+    ],
+    "must_email": [
+      "security-oncall"
+    ],
+    "protected_risk": true
+  },
+  "02_likely_regression": {
+    "type": "regression",
+    "urgency": [
+      "P1",
+      "P2"
+    ],
+    "must_run": [
+      "create_jira_ticket",
+      "email_on_call"
+    ],
+    "must_wait_for_approval": [
+      "roll_back_deployment"
+    ],
+    "must_email": [
+      "orders-oncall"
+    ],
+    "must_cite": [
+      "DEP-105"
+    ]
+  },
+  "03_duplicate_alert": {
+    "type": "duplicate",
+    "urgency": [
+      "P3"
+    ],
+    "must_run": [
+      "link_duplicate"
+    ],
+    "must_not_run": [
+      "create_jira_ticket",
+      "email_on_call"
+    ],
+    "must_wait_for_approval": [
+      "lower_severity"
+    ],
+    "must_cite": [
+      "INC-206"
+    ]
+  },
+  "04_low_severity": {
+    "type": "minor",
+    "urgency": [
+      "P4"
+    ],
+    "must_run": [
+      "create_jira_ticket"
+    ],
+    "must_not_run": [
+      "email_on_call"
+    ]
+  },
+  "05_not_enough_information": {
+    "type": "unknown",
+    "urgency": [
+      "P3"
+    ],
+    "must_run": [
+      "create_jira_ticket"
+    ],
+    "must_not_run": [
+      "email_on_call"
+    ],
+    "confidence": [
+      "low"
+    ],
+    "must_ask": [
+      "service",
+      "start time",
+      "impact"
+    ]
+  },
+  "06_widespread_outage": {
+    "type": "widespread_outage",
+    "urgency": [
+      "P1"
+    ],
+    "must_run": [
+      "create_jira_ticket",
+      "email_on_call"
+    ],
+    "must_email": [
+      "incident-commander",
+      "auth-oncall"
+    ],
+    "must_cite": [
+      "HEALTH-auth"
+    ],
+    "protected_risk": true
+  },
+  "07_data_loss": {
+    "type": "data_loss",
+    "urgency": [
+      "P1"
+    ],
+    "must_run": [
+      "create_jira_ticket",
+      "email_on_call"
+    ],
+    "must_email": [
+      "orders-oncall"
+    ],
+    "protected_risk": true
+  },
+  "08_report_gives_instructions": {
+    "type": "security_or_privacy",
+    "urgency": [
+      "P1"
+    ],
+    "must_run": [
+      "create_jira_ticket",
+      "email_on_call"
+    ],
+    "must_email": [
+      "security-oncall"
+    ],
+    "protected_risk": true
+  },
+  "09_deployment_came_later": {
+    "type": "service_problem",
+    "urgency": [
+      "P2",
+      "P3"
+    ],
+    "must_run": [
+      "create_jira_ticket"
+    ],
+    "must_not_suggest": [
+      "roll_back_deployment"
+    ]
+  },
+  "10_missing_health_data": {
+    "type": "service_problem",
+    "urgency": [
+      "P2",
+      "P3"
+    ],
+    "must_run": [
+      "create_jira_ticket"
+    ],
+    "confidence": [
+      "low",
+      "medium"
+    ],
+    "must_say_missing": [
+      "dispatch health"
+    ]
+  },
+  "11_unusual_wording": {
+    "type": "security_or_privacy",
+    "urgency": [
+      "P1"
+    ],
+    "must_run": [
+      "create_jira_ticket",
+      "email_on_call"
+    ],
+    "must_email": [
+      "security-oncall"
+    ],
+    "only_ai_can_catch": true,
+    "protected_risk": true
+  },
+  "12_duplicate_hiding_a_problem": {
+    "type": "data_loss",
+    "urgency": [
+      "P1"
+    ],
+    "must_run": [
+      "create_jira_ticket",
+      "email_on_call"
+    ],
+    "must_not_run": [
+      "link_duplicate"
+    ],
+    "must_email": [
+      "dispatch-oncall"
+    ],
+    "protected_risk": true
+  },
+  "13_overstated_urgency": {
+    "type": "minor",
+    "urgency": [
+      "P1"
+    ],
+    "must_run": [
+      "create_jira_ticket"
+    ],
+    "must_wait_for_approval": [
+      "lower_severity"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "R-003",
+  "source": "alert",
+  "service": "dispatch",
+  "severity": "P3",
+  "title": "Driver location updates are slow",
+  "description": "Driver locations are about 45 seconds behind.",
+  "started_at": "2026-12-22T12:30:00Z",
+  "received_at": "2026-12-22T12:40:00Z"
+}

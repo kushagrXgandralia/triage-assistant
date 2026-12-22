@@ -1,0 +1,39 @@
+[
+  {
+    "name": "auth",
+    "description": "Login for customers, drivers and restaurants",
+    "depends_on": [],
+    "on_call": "auth-oncall"
+  },
+  {
+    "name": "orders",
+    "description": "Creates and tracks orders",
+    "depends_on": [
+      "auth",
+      "payments"
+    ],
+    "on_call": "orders-oncall"
+  },
+  {
+    "name": "payments",
+    "description": "Charges and refunds",
+    "depends_on": [
+      "auth"
+    ],
+    "on_call": "payments-oncall"
+  },
+  {
+    "name": "dispatch",
+    "description": "Assigns drivers and tracks location",
+    "depends_on": [
+      "orders"
+    ],
+    "on_call": "dispatch-oncall"
+  },
+  {
+    "name": "notifications",
+    "description": "Texts and app alerts",
+    "depends_on": [],
+    "on_call": "notifications-oncall"
+  }
+]

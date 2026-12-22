@@ -1,0 +1,9 @@
+[
+  {
+    "id": "DEP-102",
+    "service": "notifications",
+    "version": "2.0.9",
+    "deployed_at": "2026-12-22T09:50:00Z",
+    "summary": "New wording for order confirmation texts"
+  }
+]

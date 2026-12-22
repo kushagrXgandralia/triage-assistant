@@ -1,0 +1,12 @@
+{
+  "id": "INC-205",
+  "title": "Order texts arriving late",
+  "services": [
+    "notifications"
+  ],
+  "status": "closed",
+  "opened_at": "2026-11-28T17:00:00Z",
+  "symptoms": "Texts arrived up to 25 minutes late.",
+  "cause": "The text provider was slow.",
+  "fix": "Waited. All texts were sent once the provider recovered."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "DEP-109",
+    "service": "notifications",
+    "version": "2.1.1",
+    "deployed_at": "2026-12-22T11:30:00Z",
+    "summary": "Send texts in larger groups"
+  }
+]

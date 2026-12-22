@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-22T16:48:40Z", "level": "info", "service": "payments", "message": "payment declined", "requestId": "5dbbb7ce", "reason": "card declined"}
+{"timestamp": "2026-12-22T16:51:35Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "c5a56d7e", "state": "delivered"}
+{"timestamp": "2026-12-22T16:57:11Z", "level": "info", "service": "dispatch", "message": "driver assigned", "requestId": "e5f0307e"}
+{"timestamp": "2026-12-22T17:02:08Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "3d7c95f9", "state": "delivered"}
+{"timestamp": "2026-12-22T17:02:50Z", "level": "info", "service": "dispatch", "message": "driver assigned", "requestId": "507a2560"}
+{"timestamp": "2026-12-22T17:04:13Z", "level": "info", "service": "dispatch", "message": "driver assigned", "requestId": "aaac3142"}
+{"timestamp": "2026-12-22T17:07:24Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "8c8a18b2", "state": "preparing"}
+{"timestamp": "2026-12-22T17:08:28Z", "level": "info", "service": "orders", "message": "order created", "requestId": "735c076b", "status": 201}
+{"timestamp": "2026-12-22T17:15:15Z", "level": "info", "service": "payments", "message": "refund completed", "requestId": "6f9fb997", "status": 200}
+{"timestamp": "2026-12-22T17:19:15Z", "level": "info", "service": "payments", "message": "payment declined", "requestId": "785036de", "reason": "card declined"}
+{"timestamp": "2026-12-22T17:26:06Z", "level": "info", "service": "payments", "message": "payment declined", "requestId": "10a37558", "reason": "card declined"}
+{"timestamp": "2026-12-22T17:31:18Z", "level": "warn", "service": "orders", "message": "dispatch did not respond", "requestId": "a7298c66", "waitedSeconds": 10}
+{"timestamp": "2026-12-22T17:34:52Z", "level": "info", "service": "auth", "message": "token refreshed", "requestId": "95a4d257"}
+{"timestamp": "2026-12-22T17:36:42Z", "level": "warn", "service": "orders", "message": "dispatch did not respond", "requestId": "531ec56c", "waitedSeconds": 10}
+{"timestamp": "2026-12-22T17:40:58Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "d814d575", "state": "preparing"}

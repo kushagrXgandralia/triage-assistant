@@ -1,0 +1,8 @@
+{
+  "id": "R-011",
+  "source": "support",
+  "service": "orders",
+  "title": "Strange thing with delivery links",
+  "description": "When I change the number in the link, I get a different person's delivery details.",
+  "received_at": "2026-12-22T15:10:00Z"
+}

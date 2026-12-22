@@ -1,0 +1,9 @@
+[
+  {
+    "id": "DEP-107",
+    "service": "orders",
+    "version": "5.2.1",
+    "deployed_at": "2026-12-22T16:10:00Z",
+    "summary": "Show estimated delivery time on the order page"
+  }
+]

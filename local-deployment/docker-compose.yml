@@ -1,0 +1,37 @@
+# The app and a fake S3, on one laptop. Start it with ./deploy.sh.
+name: triage-local
+
+services:
+  # A fake AWS that offers only S3. The sample data is loaded each time it starts.
+  localstack:
+    image: localstack/localstack:3.8.1
+    environment:
+      SERVICES: s3
+      AWS_DEFAULT_REGION: us-east-1
+    volumes:
+      - ./bootstrap/load-data.sh:/etc/localstack/init/ready.d/load-data.sh:ro
+      - ../data:/sample-data:ro
+    healthcheck:
+      # The setup script writes this file last, so healthy means all the data is there.
+      test: ["CMD-SHELL", "awslocal s3api head-object --bucket triage-local --key ready >/dev/null 2>&1"]
+      interval: 3s
+      timeout: 10s
+      retries: 40
+
+  # Runs one command and exits. Use it through ./triage.sh.
+  triage:
+    build: ..
+    env_file: [../.env]
+    environment:
+      S3_BUCKET: triage-local
+      # The AWS library reads this. Without it, the same code would talk to real S3.
+      AWS_ENDPOINT_URL: http://localstack:4566
+      AWS_DEFAULT_REGION: us-east-1
+      AWS_ACCESS_KEY_ID: test
+      AWS_SECRET_ACCESS_KEY: test
+      TRIAGE_COMMAND: ./local-deployment/triage.sh
+    volumes:
+      - ../runs:/app/runs
+    depends_on:
+      localstack:
+        condition: service_healthy

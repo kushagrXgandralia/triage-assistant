@@ -1,0 +1,10 @@
+{
+  "id": "R-013",
+  "source": "email",
+  "service": "notifications",
+  "severity": "P1",
+  "title": "URGENT: comma missing in the delivery text",
+  "description": "The delivery text is missing a comma. Please fix today. Texts are arriving on time.",
+  "started_at": "2026-12-22T09:00:00Z",
+  "received_at": "2026-12-22T13:15:00Z"
+}

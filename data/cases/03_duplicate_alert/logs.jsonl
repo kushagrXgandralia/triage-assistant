@@ -1,0 +1,15 @@
+{"timestamp": "2026-12-22T11:41:50Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "cd085b71", "role": "customer"}
+{"timestamp": "2026-12-22T11:41:54Z", "level": "info", "service": "dispatch", "message": "delivery completed", "requestId": "93b05a04"}
+{"timestamp": "2026-12-22T11:48:24Z", "level": "info", "service": "orders", "message": "order status updated", "requestId": "71d2af72", "state": "delivered"}
+{"timestamp": "2026-12-22T11:49:18Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "f6ced90a", "delaySeconds": 3}
+{"timestamp": "2026-12-22T11:50:03Z", "level": "info", "service": "orders", "message": "order page served", "requestId": "ef829c88", "status": 200}
+{"timestamp": "2026-12-22T11:55:40Z", "level": "info", "service": "orders", "message": "order page served", "requestId": "2257989f", "status": 200}
+{"timestamp": "2026-12-22T12:01:24Z", "level": "info", "service": "dispatch", "message": "location updated", "requestId": "e0fd67dd", "delaySeconds": 3}
+{"timestamp": "2026-12-22T12:06:44Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "5d92b243", "role": "driver"}
+{"timestamp": "2026-12-22T12:11:54Z", "level": "info", "service": "notifications", "message": "app alert sent", "requestId": "18f2c41c"}
+{"timestamp": "2026-12-22T12:12:33Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "092fdddf", "seconds": 4}
+{"timestamp": "2026-12-22T12:18:27Z", "level": "info", "service": "notifications", "message": "text sent", "requestId": "22cedafb", "seconds": 2}
+{"timestamp": "2026-12-22T12:28:08Z", "level": "info", "service": "auth", "message": "login succeeded", "requestId": "7eb0adf4", "role": "customer"}
+{"timestamp": "2026-12-22T12:31:10Z", "level": "warn", "service": "dispatch", "message": "location update delayed", "requestId": "378c74dc", "delaySeconds": 41}
+{"timestamp": "2026-12-22T12:34:45Z", "level": "warn", "service": "dispatch", "message": "location update delayed", "requestId": "420b0ebe", "delaySeconds": 47}
+{"timestamp": "2026-12-22T12:38:20Z", "level": "warn", "service": "dispatch", "message": "location update delayed", "requestId": "f729b4c8", "delaySeconds": 44}
